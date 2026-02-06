@@ -1,0 +1,1317 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww29200\viewh18400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <?xml version="1.0" encoding="UTF-8" ?>\
+<!DOCTYPE html>\
+<html lang='en' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>\
+  <head>\
+    <meta charset='UTF-8'/>\
+    <meta content='width=device-width, initial-scale=1.0' name='viewport'/>\
+    <title>Welcome</title>\
+    <link href='style.css' rel='stylesheet'/>\
+    \
+    <b:skin><![CDATA[\
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");\
+\
+*,\
+*::before,\
+*::after \{\
+  box-sizing: border-box;\
+  font-family: "Inter", sans-serif;\
+\}\
+\
+:root \{\
+  --dark-color: #1a1423;\
+\
+  --light-color: #fdfffc;\
+  --accent-color: #7161ef;\
+  --Green-color: #61ef8e;\
+\}\
+\}\
+\
+html \{\
+  scroll-behavior: smooth;\
+\}\
+\
+body \{\
+  margin: 0;\
+  color: var(--dark-color);\
+\}\
+\
+a \{\
+  color: var(--dark-color);\
+  text-decoration: none;\
+\}\
+\
+.container \{\
+  max-width: 1200px;\
+  margin-inline: auto;\
+  padding: 0 32px;\
+\}\
+\
+.btn \{\
+  background: var(--accent-color);\
+  color: var(--light-color);\
+  padding: 8px 32px;\
+  border: 2px solid var(--accent-color);\
+  display: inline-block;\
+  font-weight: 500;\
+  cursor: pointer;\
+  transition: all 300ms ease;\
+\}\
+\
+.btn:hover \{\
+  background: #5947de;\
+  border: 2px solid #5947de;\
+\}\
+\
+.btn.outlined \{\
+  color: var(--Dark-color);\
+  background: var(--Green-color);\
+\}\
+\
+.btn.outlined:hover \{\
+  background: var(--Green-color);\
+  color: #fff;\
+\}\
+\
+.btn.light \{\
+  background: var(--light-color);\
+  color: var(--dark-color);\
+  border: 2px solid var(--light-color);\
+\}\
+\
+.btn.light:hover \{\
+  background: var(--accent-color);\
+  color: var(--light-color);\
+\}\
+\
+img \{\
+  width: 100%;\
+  display: flex;\
+  object-fit: cover;\
+\}\
+\
+h1 \{\
+  font-size: 60px;\
+  line-height: 100%;\
+  font-weight: 800;\
+  letter-spacing: -1px;\
+  margin: 16px 0;\
+  background: linear-gradient(90deg, #433798 20%, #1a1423 60%);\
+  background-clip: text;\
+  -webkit-background-clip: text;\
+  color: transparent;\
+\}\
+\
+h2 \{\
+  font-size: 21px;\
+  line-height: 120%;\
+  font-weight: 800;\
+  letter-spacing: -1px;\
+  margin: 8px 0;\
+  background: linear-gradient(90deg, #4437a4 8%, #0f0916 60%);\
+  background-clip: text;\
+  -webkit-background-clip: text;\
+  color: transparent;\
+\}\
+\
+h3 \{\
+  font-size: 24px;\
+  line-height: 130%;\
+  letter-spacing: -1px;\
+  margin: 8px 0;\
+\}\
+\
+p \{\
+  font-size: 16px;\
+  line-height: 160%;\
+\}\
+\
+section \{\
+  padding: 120px 0;\
+\}\
+\
+/* Navbar */\
+\
+nav \{\
+  position: fixed;\
+  top: 0;\
+  display: flex;\
+  justify-content: space-between;\
+  align-items: center;\
+  left: 0;\
+  right: 0;\
+  max-width: 1200px;\
+  margin-inline: auto;\
+  z-index: 5;\
+  padding: 16px 32px;\
+  background: rgba(255, 255, 255, 0.8);\
+  backdrop-filter: blur(10px);\
+  --webkit-backdrop-filter: blur(10px);\
+  box-shadow: 0 8px 42px rgba(0, 0, 0, 0.1);\
+\}\
+\
+nav .menu-items \{\
+  display: flex;\
+  align-items: center;\
+  gap: 40px;\
+  font-weight: 500;\
+\}\
+\
+nav .menu-items a:hover \{\
+  color: var(--accent-color);\
+\}\
+\
+nav .menu-items .btn:hover \{\
+  color: var(--light-color);\
+\}\
+\
+.logo \{\
+  font-weight: 700;\
+  font-size: 18px;\
+\}\
+\
+/* Hero Section */\
+\
+header \{\
+  display: flex;\
+  height: 100vh;\
+  align-items: center;\
+  padding-top: 70px;\
+  min-height: 600px;\
+  max-height: 800px;\
+  position: relative;\
+\}\
+\
+.buttons \{\
+  display: flex;\
+  gap: 24px;\
+  margin-top: 32px;\
+\}\
+\
+header .left \{\
+  max-width: 50%;\
+\}\
+\
+header .right \{\
+  position: absolute;\
+  bottom: 0;\
+  right: 0;\
+\}\
+\
+header .right img \{\
+  height: 600px;\
+  object-fit: cover;\
+\}\
+\
+header .bg-color \{\
+  position: absolute;\
+  width: 400px;\
+  height: 400px;\
+  background: #ad95ff;\
+  right: 0;\
+  top: 120px;\
+  z-index: -1;\
+  border-radius: 50%;\
+  filter: blur(115px);\
+\}\
+\
+/* Featured Section */\
+\
+.featured \{\
+  z-index: 2;\
+  position: relative;\
+\}\
+\
+.featured img \{\
+  width: auto;\
+  height: 32px;\
+\}\
+\
+.featured .logos \{\
+  display: flex;\
+  gap: 60px;\
+  flex-wrap: wrap;\
+  justify-content: center;\
+\}\
+\
+.featured .container \{\
+  display: flex;\
+  flex-direction: column;\
+  gap: 8px;\
+  align-items: center;\
+  padding: 40px 32px;\
+  box-shadow: 0 0 42px -20px rgba(0, 0, 0, 0.2);\
+  border-radius: 30px;\
+  background: var(--light-color);\
+\}\
+\
+/* About section */\
+\
+#about \{\
+  background: #f5f5f5;\
+  margin-top: -60px;\
+  padding-top: 180px;\
+\}\
+\
+#about .container \{\
+  display: flex;\
+  align-items: center;\
+  gap: 80px;\
+\}\
+\
+section .icon \{\
+  width: 30px;\
+\}\
+\
+.features-container \{\
+  display: flex;\
+  gap: 40px;\
+  margin-top: 32px;\
+\}\
+\
+.feature \{\
+  flex: 1;\
+\}\
+\
+section .btn \{\
+  margin-top: 28px;\
+\}\
+\
+/* Services section */\
+\
+section .heading-container \{\
+  max-width: 500px;\
+  text-align: center;\
+  margin-bottom: 60px;\
+  margin-inline: auto;\
+\}\
+\
+.services-container \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));\
+  gap: 40px;\
+\}\
+\
+.services-container .service \{\
+  box-shadow: 0 6px 40px rgba(0, 0, 0, 0.1);\
+  transition: all 300ms ease;\
+\}\
+\
+.services-container .content \{\
+  padding: 16px;\
+\}\
+\
+.services-container .service:hover \{\
+  transform: scale(1.04);\
+  box-shadow: 0 3px 80px rgba(0, 0, 0, 0.1);\
+\}\
+\
+/* Why Section */\
+\
+#why .container \{\
+  display: flex;\
+  gap: 60px;\
+  align-items: center;\
+\}\
+\
+#why \{\
+  background: var(--accent-color);\
+  color: var(--light-color);\
+\}\
+\
+#why h2 \{\
+  background: var(--light-color);\
+  background-clip: text;\
+  -webkit-background-clip: text;\
+  color: transparent;\
+\}\
+\
+#why .icon \{\
+  filter: brightness(0) invert(1);\
+\}\
+\
+/* Blog section */\
+\
+.labels a \{\
+  color: var(--light-color);\
+  font-weight: 500;\
+  font-size: 11px;\
+  text-transform: uppercase;\
+  letter-spacing: 2px;\
+\}\
+\
+.label \{\
+  background: var(--accent-color);\
+  padding: 3px 6px;\
+  border-radius: 4px;\
+\}\
+\
+/* Contact Form */\
+\
+#contact \{\
+  background: #f5f5f5;\
+\}\
+\
+form \{\
+  display: flex;\
+  flex-direction: column;\
+  gap: 16px;\
+\}\
+\
+form .group \{\
+  display: flex;\
+  gap: 16px;\
+\}\
+\
+form input,\
+form textarea \{\
+  width: 100%;\
+  padding: 10px 24px;\
+  background: #fff;\
+  border: none;\
+  font-size: 16px;\
+\}\
+\
+form textarea \{\
+  height: 100px;\
+  resize: none;\
+\}\
+\
+form .btn \{\
+  font-size: 16px;\
+  width: fit-content;\
+  margin-top: 0;\
+\}\
+\
+/* Footer */\
+\
+footer .social img \{\
+  width: 30px;\
+  transition: all 300ms ease;\
+\}\
+\
+footer .social img:hover \{\
+  transform: scale(1.2);\
+\}\
+\
+footer \{\
+  background: var(--dark-color);\
+  color: var(--light-color);\
+  padding: 60px 32px;\
+\}\
+\
+footer a \{\
+  color: var(--light-color0);\
+\}\
+\
+footer .social \{\
+  display: flex;\
+  gap: 32px;\
+  margin-top: 24px;\
+\}\
+\
+footer .top \{\
+  display: flex;\
+  justify-content: space-between;\
+\}\
+\
+footer .logo \{\
+  font-size: 24px;\
+\}\
+\
+footer .copyright \{\
+  color: rgba(255, 255, 255, 0.5);\
+\}\
+\
+/* Hidden elements */\
+\
+.menu-icon,\
+.mobile-menu-items,\
+.mobile-icons-container \{\
+  display: none;\
+\}\
+\
+@media (max-width: 1100px) \{\
+  h1 \{\
+    font-size: 48px;\
+  \}\
+\
+  header .right img \{\
+    width: 280px;\
+  \}\
+\}\
+\
+@media (max-width: 800px) \{\
+  .mobile-menu-items \{\
+    display: flex;\
+    height: 100vh;\
+    width: 100%;\
+    position: fixed;\
+    top: 0;\
+    flex-direction: column;\
+    background: var(--dark-color);\
+    z-index: 800;\
+    justify-content: center;\
+    align-items: center;\
+    gap: 24px;\
+    transform: translateX(100%);\
+    transition: all 300ms ease;\
+  \}\
+\
+  .mobile-menu-items.active \{\
+    transform: translateX(0);\
+  \}\
+\
+  .mobile-menu-items a \{\
+    color: var(--light-color);\
+  \}\
+\
+  .mobile-menu-items .close-icon \{\
+    filter: brightness(0) invert(1);\
+    position: fixed;\
+    top: 18px;\
+    right: 32px;\
+    cursor: pointer;\
+    width: 32px;\
+  \}\
+\
+  .menu-icon \{\
+    display: block;\
+    cursor: pointer;\
+    padding: 2px;\
+    width: 32px;\
+  \}\
+\
+  h1 \{\
+    font-size: 36px;\
+    line-height: 120%;\
+  \}\
+\
+  .container \{\
+    max-width: 700px;\
+  \}\
+\
+  h2 \{\
+    font-size: 28px;\
+    line-height: 130%;\
+  \}\
+\
+  h3 \{\
+    font-size: 20px;\
+  \}\
+\
+  nav .menu-items \{\
+    display: none;\
+  \}\
+\
+  /* Header */\
+\
+  header .right \{\
+    position: relative;\
+    display: flex;\
+    justify-content: center;\
+  \}\
+\
+  header \{\
+    flex-direction: column-reverse;\
+    height: auto;\
+    gap: 20px;\
+    max-height: fit-content;\
+    padding-bottom: 60px;\
+  \}\
+\
+  header .right img \{\
+    width: 70%;\
+    height: auto;\
+    border-radius: 0 0 30% 30%;\
+  \}\
+\
+  header .left \{\
+    max-width: 100%;\
+  \}\
+\
+  /* Featured */\
+\
+  .featured .logos \{\
+    gap: 36px;\
+  \}\
+\
+  .featured img \{\
+    height: 28px;\
+  \}\
+\
+  /* About */\
+\
+  #about .container \{\
+    flex-direction: column;\
+  \}\
+\
+  .features-container \{\
+    flex-direction: column;\
+  \}\
+\
+  /* Why Choose Us Section */\
+\
+  #why .container \{\
+    flex-direction: column;\
+  \}\
+\
+  /* Contact */\
+\
+  form .group \{\
+    flex-direction: column;\
+  \}\
+\
+  /* Footer */\
+\
+  footer .top \{\
+    flex-direction: column;\
+  \}\
+\
+  footer \{\
+    padding: 40px 0;\
+  \}\
+\
+  footer .copyright \{\
+    margin-top: 40px;\
+  \}\
+\}\
+\
+/* Blog List page */\
+\
+.post-container .container \{\
+  margin-top: 100px;\
+  padding: 40px 32px;\
+  margin-bottom: 60px;\
+  box-shadow: 0 8px 42px rgba(0, 0, 0, 0.1);\
+  padding-bottom: 60px;\
+  display: flex;\
+  gap: 40px;\
+\}\
+\
+.post-container h2 \{\
+  font-size: 28px;\
+  margin-bottom: 20px;\
+\}\
+\
+.blog-list .card \{\
+  display: flex;\
+  align-items: center;\
+\}\
+\
+.blog-list .card img \{\
+  height: 160px;\
+  width: 240px;\
+\}\
+\
+.blog-list .blog-list-content \{\
+  padding: 0 24px;\
+\}\
+\
+.blog-list .cards-container \{\
+  display: flex;\
+  flex-direction: column;\
+  gap: 32px;\
+\}\
+\
+/* Sidebar */\
+\
+aside \{\
+  width: 300px;\
+  min-width: 300px;\
+  display: flex;\
+  flex-direction: column;\
+  gap: 60px;\
+\}\
+\
+aside h3 \{\
+  background: var(--dark-color);\
+  color: var(--light-color);\
+  padding: 12px 24px;\
+  text-align: center;\
+  font-size: 18px;\
+  letter-spacing: 1px;\
+  margin-bottom: 16px;\
+\}\
+\
+aside a \{\
+  line-height: 1.7;\
+\}\
+\
+aside .widget-content \{\
+  display: flex;\
+  flex-direction: column;\
+  gap: 24px;\
+\}\
+\
+aside .popular-posts \{\
+  display: flex;\
+  flex-direction: column;\
+  gap: 24px;\
+\}\
+\
+aside .popular-posts .card \{\
+  display: flex;\
+  align-items: center;\
+  gap: 16px;\
+\}\
+\
+aside .popular-posts img \{\
+  width: 60px;\
+  height: 60px;\
+\}\
+\
+aside .categories-list .widget-content \{\
+  display: flex;\
+  flex-direction: row;\
+  flex-wrap: wrap;\
+  gap: 8px;\
+\}\
+\
+aside .categories-list .label \{\
+  color: var(--light-color);\
+  font-size: 13px;\
+\}\
+\
+aside .download-btn \{\
+  background: #ff385c;\
+  padding: 8px 24px;\
+  color: var(--light-color);\
+  text-align: center;\
+  font-weight: bold;\
+  width: 100%;\
+  display: inline-block;\
+\}\
+\
+@media (max-width: 1000px) \{\
+  .post-container .container \{\
+    flex-direction: column;\
+  \}\
+\
+  .post-container .blog-list .card img \{\
+    width: 100%;\
+  \}\
+\
+  aside \{\
+    width: 100%;\
+  \}\
+\}\
+\
+@media (max-width: 800px) \{\
+  .post-container .container \{\
+    margin-top: 60px;\
+  \}\
+\}\
+\
+/* Single Post */\
+\
+.post-container .content \{\
+  flex: 1;\
+\}\
+\
+.breadcrumbs \{\
+  background: #f3f3f3;\
+  width: fit-content;\
+  font-size: 14px;\
+  padding: 0 24px;\
+  line-height: 1.8;\
+  margin-bottom: 24px;\
+  border-radius: 4px;\
+\}\
+\
+.post-heading \{\
+  font-size: 40px;\
+  line-height: 120%;\
+\}\
+\
+.post-meta \{\
+  display: flex;\
+  flex-direction: column;\
+  gap: 8px;\
+\}\
+\
+.post-container .thumbnail \{\
+  margin-top: 32px;\
+\}\
+\
+.post-container .post-body \{\
+  margin-bottom: 60px;\
+  padding-bottom: 60px;\
+  border-bottom: 1px solid #dbdbdb;\
+\}\
+\
+.post-container .recent-posts-container h3 \{\
+  font-size: 20px;\
+\}\
+\
+@media (max-width: 800px) \{\
+  .post-heading \{\
+    font-size: 36px;\
+  \}\
+\}\
+\
+/* 404 page */\
+\
+.not-found.container \{\
+  display: flex;\
+  align-items: center;\
+  justify-content: center;\
+\}\
+\
+.not-found.container .left,\
+.not-found.container .right \{\
+  flex: 1;\
+\}\
+\
+.not-found.container .left img \{\
+  height: 300px;\
+  width: auto;\
+\}\
+\
+.not-found.container .left \{\
+  display: flex;\
+  justify-content: center;\
+\}\
+\
+.text-404 \{\
+  font-size: 180px;\
+  font-weight: 800;\
+  line-height: 100%;\
+\}\
+\
+.not-found.container p \{\
+  margin: 8px 0;\
+\}\
+\
+.not-found.container h4 \{\
+  font-size: 20px;\
+\}\
+\
+.not-found.container ul li \{\
+  margin: 8px 0;\
+  text-align: left;\
+\}\
+\
+.not-found.container a \{\
+  text-decoration: underline;\
+  color: var(--accent-color);\
+\}\
+\
+@media (max-width: 1000px) \{\
+  .not-found.container .right \{\
+    max-width: 500px;\
+    text-align: center;\
+  \}\
+\
+  .not-found.container .left img \{\
+    height: 240px;\
+  \}\
+\
+  .not-found.container .text-404 \{\
+    font-size: 120px;\
+  \}\
+\}\
+\
+/* Search box */\
+\
+.search-icon svg \{\
+  width: 24px;\
+\}\
+\
+.search-icon \{\
+  cursor: pointer;\
+\}\
+\
+.search-container \{\
+  position: fixed;\
+  display: grid;\
+  place-items: center;\
+  inset: 0;\
+  padding: 32px;\
+  background: rgba(0, 0, 0, 0.8);\
+  z-index: 800;\
+  backdrop-filter: blur(8px);\
+  opacity: 0;\
+  pointer-events: none;\
+  transition: all 300ms ease;\
+\}\
+\
+.search-container.active \{\
+  opacity: 1;\
+  pointer-events: auto;\
+\}\
+\
+.search-container input[type="text"] \{\
+  width: 700px;\
+  border-radius: 8px;\
+  font-size: 20px;\
+  padding-block: 16px;\
+  border: none;\
+  padding-left: 60px;\
+  padding-right: 70px;\
+\}\
+\
+.search-container .search-input-container::after \{\
+  content: "Esc";\
+  position: absolute;\
+  top: 50%;\
+  transform: translateY(-50%);\
+  right: 16px;\
+  font-size: 13px;\
+  padding: 4px 8px;\
+  background: rgba(187, 187, 187, 0.2);\
+  border: 1px solid rgba(0, 0, 0, 0.2);\
+  border-radius: 4px;\
+\}\
+\
+.search-container input[type="text"]:focus \{\
+  outline: none;\
+\}\
+\
+.search-container .search-input-container \{\
+  position: relative;\
+\}\
+\
+.search-container .icon \{\
+  position: absolute;\
+  left: 16px;\
+  top: 50%;\
+  transform: translateY(-50%);\
+  content: "";\
+\}\
+\
+.search-container .icon svg \{\
+  width: 24px;\
+\}\
+\
+.search-container .search-btn \{\
+  padding: 12px 24px;\
+  font-size: 16px;\
+  font-weight: bold;\
+  border: none;\
+  background: var(--light-color);\
+  border-radius: 8px;\
+  width: fit-content;\
+\}\
+\
+@media (max-width: 1000px) \{\
+  .search-container form \{\
+    width: 100%;\
+  \}\
+\
+  .search-container input[type="text"] \{\
+    width: 100%;\
+    font-size: 18px;\
+  \}\
+\
+  .search-container .search-input-container::after \{\
+    display: none;\
+  \}\
+\}\
+\
+@media (max-width: 800px) \{\
+  .mobile-icons-container \{\
+    display: flex;\
+    gap: 24px;\
+  \}\
+\}\
+\
+\
+\
+      ]]></b:skin>\
+      \
+  </head>\
+  <body>\
+    \
+    <b:section id='main'/>\
+    \
+    <div class='mobile-menu-items'>\
+      <div class='close-icon'>\
+        <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUQUqq6fR0DkfTZt6YnBKGduweHMOSSJqelnrF9aFXBNFObv1-HW6YtAIsIvBrOBiUBuymIGMzQSGiIc_fn0-wa_efDmcy66RQlqmB2ZVO30ui9qCMoWmJUyF6PMdJra9TPgEnzIhT_sO6Shbb9XkngCBt9u69XnbBEWCvSN_Tyqe2MpaCRRumvC47jEYd/s1600/close-icon.webp'/>\
+      </div>\
+      <a href='#about'>About Us</a>\
+      <a href='#services'>Services</a>\
+      <a href='#blog'>Blog</a>\
+      <a href='#contact'>Contact Us</a>\
+      <a class='btn' href='#'>Learn</a>\
+    </div>\
+\
+    <div class='container'>\
+      <nav>\
+        <div class='logo'>\
+          <a href='#'>REVISION DRIVE</a>\
+        </div>\
+\
+        <div class='menu-items'>\
+          <a href='#about'>About Us</a>\
+          <a href='#services'>Services</a>\
+          <a href='#blog'>Blog</a>\
+          <a href='#contact'>Contact Us</a>\
+          <a class='btn' href='#'>Learn</a>\
+        </div>\
+\
+        <div class='menu-icon'>\
+          <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-gNN_zwtDzzQdTwjqojKB12tDA2XG1Bn7yJjvtyu-9qhC6-Wuso_RoR8v26_CHkQlge7S9ZvX9zIsPC7YomUTcOdQZlB7lnuv0dm9_GMe198PiATpWONUWyuokuWCh0rmNvmjZaF0CZPYovaBXo0oJ4LC5lxfozATWtgRIoITNtvC1cmCN9aZnElfK-6Z/s1600/menu-icon.webp'/>\
+        </div>\
+      </nav>\
+\
+      <!-- End of navbar -->\
+\
+      <header>\
+        <div class='left'>\
+          <h1>Your All-in-One IB Revision Drive</h1>\
+          <p class='sub-heading'>\
+            A single DRIVE of structured IB resources built to support fast revision, clear concepts, and consistent exam success.\
+          </p>\
+\
+          <div class='buttons'>\
+            <a class='btn' href='#'>Learn More</a>\
+            <a class='btn outlined' href='https://wa.me/message/6NDNCFBNSRKJC1'>Whatsapp</a>\
+          </div>\
+        </div>\
+\
+        <div class='right'>\
+          <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzEFhJD_gRFEeGj_gmUlQG1Eixeq6QlD37xe2JXSyueB-He90SzGz-cDFF2q1-Yog6O0oJb4MHOPQTueOCuOcEbIYsEEHd2xPj9uZXjR0hgOaMrnywRNepVXEjFCUETuMvlbBD-3jOUnX7eeAi7y5KU4A10cat3PoU_fIvld9LINLV8yu4WbJKVU77dt5l/w640-h640/home-2.png'/>\
+        </div>\
+        <div class='bg-color'/>\
+      </header>\
+    </div>\
+\
+    <!-- End of hero section -->\
+\
+    <div class='featured'>\
+      <div class='container'>\
+        <h2>Download Revision Notes, Practice Questions and IB Past Papers  <Form/></h2>\
+        \
+        </div>\
+      </div>\
+    \
+        \
+\
+    <!-- End of featured section -->\
+\
+    <section id='about'>\
+      <div class='container'>\
+        <div class='left'>\
+          <h2>Unlock the Power of IB: Mastering the Core</h2>\
+          <p>\
+            We provide the resources you need to navigate the core requirements, master the content, and genuinely unlock the power of your IB experience.\
+          </p>\
+\
+          <div class='features-container'>\
+            <div class='feature'>\
+              <div class='icon'>\
+                <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi9HVq6heHr5fKkTGmwBlNytaszs5_W0Po0ru9aCWyunPTUiMgMrEvzdB9PvBLcaLfwaNUWdCAgkE4lJXGUjwxAxS5y3aPFAHl4GJtNJU0OebB2Qc-qWH6QKW1wi42hzfP6wXLDcjTdmjkfPOq3eowqP8jXV5Yg90koyr8KBke9WbiCAawL4eggbtC8pWG/s1600/check-icon.webp'/>\
+              </div>\
+              <h3>Scannable Notes</h3>\
+              <p>\
+                Notes are tailored to answer specific types of exam questions.\
+              </p>\
+            </div>\
+\
+            <div class='feature'>\
+              <div class='icon'>\
+                <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi9HVq6heHr5fKkTGmwBlNytaszs5_W0Po0ru9aCWyunPTUiMgMrEvzdB9PvBLcaLfwaNUWdCAgkE4lJXGUjwxAxS5y3aPFAHl4GJtNJU0OebB2Qc-qWH6QKW1wi42hzfP6wXLDcjTdmjkfPOq3eowqP8jXV5Yg90koyr8KBke9WbiCAawL4eggbtC8pWG/s1600/check-icon.webp'/>\
+              </div>\
+              <h3>Exam Questions</h3>\
+              <p>\
+                Direct reference to the different exam papers and skill building.\
+              </p>\
+            </div>\
+          </div>\
+\
+          <a class='btn outlined' href='#'>Learn More</a>\
+        </div>\
+\
+        <div class='right'>\
+          <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh72Z3vRY2DEh0RFKdc995mWIYKqai5ytUl65M1kW9Bffse0UqRY_iFuGnZRupdUAVcnRTPAVuBNOT3E7wG5FwRSS-tCJsX2TjEGnLGk3D_YGH9AesxlvzQBZn8uty2SCAFuRv3BVbpPu80uySbYxO4WXDH_nntdJozKm7tYAhDj3bMPkLc9kCUFHYwqwTi/w640-h601/notes%20and%20worksheet.png'/>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <!-- End of about section  -->\
+\
+    <section id='services'>\
+      <div class='container'>\
+        <div class='heading-container'>\
+          <h2>Service We Offer</h2>\
+          <p>\
+            Concise, expert-written notes covering every topic and sub-topic\
+             for various IB subjects (HL and SL), including the DP Core.\
+        \
+          </p>\
+        </div>\
+\
+        <div class='services-container'>\
+          <div class='service'>\
+            <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv90Rn_aUU8nXcT5uQ6tlV_sAC-IH8shZoG7XHINVRSMEluGH0xo88eHJBYWck308zangbW8Zd9PXlJuo_9-W70Dqt_3S86f0VKi4En5WNPA33CEUWkWiAL9aSaByRQ36hny5dWkpKz_iU1FqNFT-_aHuoFFO-fBslS8JMIeHf2lLwITQlZ7eUff3jqx9X/w640-h640/zoom.png'/>\
+            <div class='content'>\
+              <h3>Online Classes</h3>\
+              <p>\
+                Maximize learning with personalized, focused, one-on-one Zoom classes, \
+                offering flexible scheduling \
+                and immediate expert feedback tailored to your success.\
+              </p>\
+            </div>\
+          </div>\
+\
+          <div class='service'>\
+            <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4T1WsppBMenN1UmggRXYkw7wpDFiRsIbfD87xr9Gnr9Y7er5dR1PN3Sij9qCtIzSFEYNEtc1Ty1dDoxMM6Vkz8HVg7NOEtNrbF-scrdq1vkEWB8kEP4gtFZ-Yj2nhU6RSoegDwVHL2HGJi8PeewqmQhL4kAZHsfKXTxtdDUT2rtD3cL9s18WR2mJzHht0/w640-h640/gdc.png'/>\
+            <div class='content'>\
+              <h3>GDC Lectures</h3>\
+              <p>\
+                Recorded Tutorials for Graphic Display Calculators (GDC)\
+                Common Models Covered are Casio fx-CG50, fx-9750GII; TI-Nspire CX II, TI-84 Plus CE.\
+              </p>\
+            </div>\
+          </div>\
+\
+          <div class='service'>\
+            <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja8XhTXHMJb_rPvUFC59IRKEnr-hasr84vqVPkkHYdNiAN-34fPhA3bt-LUi2eodftBteUj2xb3vK1Zj4GxR3qFYwbeNN8vTuaivzaNEy2YFRhnS4-G0OxtUVpA3HD6LzxFWVSp6C8nt-4NF555fT-br45zmmV8phT-k-IpWfkytiVM5PojPlG8E0MuNHG/w640-h640/IA.png'/>\
+            <div class='content'>\
+              <h3>Internal Assessment (IA) Support Services</h3>\
+              <p>\
+                Structured Guidance and Expert Review for High-Impact Projects.\
+                Dedicated One-on-One Tutoring and Review for Flawless Work.\
+              </p>\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <!-- End of services section -->\
+\
+    <section id='why'>\
+      <div class='container'>\
+        <div class='left'>\
+          <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc00Z1dilKxXGUrB69oNbVd8kWPaFeB-oJL3odYbRoCZrJn7v6B3QE8Wzv-TVqP_haYI250EnYsU7EIh7mSPezgLZb56tqG2TWWPrEyaL0Dm5O288uTTRQNXt4iXgXmPEQuoUkyeNl4tYRrmuflJWGtPilOUOGccPH5evHbkvvqelIJ2xmNPxeEgrD413M/s16000/image2.png'/>\
+        </div>\
+\
+        <div class='right'>\
+          <h2>Why Choose Revision Drive for IB Exam Preparation</h2>\
+          <p>\
+            We specialize in expert IB Exam preparation, \
+            leveraging the power of innovative digital tools built with Flutter to deliver an exceptional, \
+            results-oriented revision experience.\
+          </p>\
+\
+          <div class='features-container'>\
+            <div class='feature'>\
+              <div class='icon'>\
+                <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi9HVq6heHr5fKkTGmwBlNytaszs5_W0Po0ru9aCWyunPTUiMgMrEvzdB9PvBLcaLfwaNUWdCAgkE4lJXGUjwxAxS5y3aPFAHl4GJtNJU0OebB2Qc-qWH6QKW1wi42hzfP6wXLDcjTdmjkfPOq3eowqP8jXV5Yg90koyr8KBke9WbiCAawL4eggbtC8pWG/s1600/check-icon.webp'/>\
+              </div>\
+              <h3>Expertise</h3>\
+              <p>\
+                Our team of skilled Teachers has extensive expertise in\
+                IB Exam Preparation.\
+              </p>\
+            </div>\
+\
+            <div class='feature'>\
+              <div class='icon'>\
+                <img alt='' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi9HVq6heHr5fKkTGmwBlNytaszs5_W0Po0ru9aCWyunPTUiMgMrEvzdB9PvBLcaLfwaNUWdCAgkE4lJXGUjwxAxS5y3aPFAHl4GJtNJU0OebB2Qc-qWH6QKW1wi42hzfP6wXLDcjTdmjkfPOq3eowqP8jXV5Yg90koyr8KBke9WbiCAawL4eggbtC8pWG/s1600/check-icon.webp'/>\
+              </div>\
+              <h3>Customization</h3>\
+              <p>\
+                We tailor each subject to meet the unique requirements and\
+                preferences of our Students.\
+              </p>\
+            </div>\
+          </div>\
+\
+          <a class='btn light' href='https://wa.me/message/6NDNCFBNSRKJC1'>Contact Us</a>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <!-- End of why choose us section -->\
+\
+    <div class='container'>\
+      <section id='blog'>\
+        <div class='heading-container'>\
+          <h2>Our Latest Articles</h2>\
+          <p>Discover the Latest Insights, Trends, and Updates from Our Team</p>\
+        </div>\
+\
+        <div class='services-container'>\
+          <div class='service'>\
+            <a href='#'>\
+              <img alt='' src='images/blog1.jpg'/>\
+            </a>\
+            <div class='content'>\
+              <a href='#'>\
+                <h3>Getting Started with Game Development Using Flutter</h3>\
+              </a>\
+              <div class='labels'>\
+                <a class='label' href='#'>Game Dev</a>\
+                <a class='label' href='#'>Programming</a>\
+              </div>\
+              <p>\
+                Learn the basics of game development with Flutter and create\
+                your first game.\
+              </p>\
+            </div>\
+          </div>\
+\
+          <div class='service'>\
+            <a href='#'>\
+              <img alt='' src='images/blog2.jpg'/>\
+            </a>\
+            <div class='content'>\
+              <a href='#'>\
+                <h3>Game Dev: Animations &amp; Optimization</h3>\
+              </a>\
+              <div class='labels'>\
+                <a class='label' href='#'>Game Dev</a>\
+                <a class='label' href='#'>Animations</a>\
+              </div>\
+              <p>\
+                Improve your Flutter games with advanced animations and\
+                optimization tips.\
+              </p>\
+            </div>\
+          </div>\
+\
+          <div class='service'>\
+            <a href='#'>\
+              <img alt='' src='images/blog3.jpg'/>\
+            </a>\
+            <div class='content'>\
+              <a href='#'>\
+                <h3>Adding Multiplayer Features to Flutter Games</h3>\
+              </a>\
+              <div class='labels'>\
+                <a class='label' href='#'>Networking</a>\
+                <a class='label' href='#'>Advanced</a>\
+              </div>\
+              <p>\
+                Integrate real-time multiplayer functionality into your Flutter\
+                games.\
+              </p>\
+            </div>\
+          </div>\
+        </div>\
+\
+        <a class='btn outlined' href='blog-list.html'>View All Posts</a>\
+      </section>\
+    </div>\
+\
+    <!-- End of Blog section -->\
+\
+    <section id='contact'>\
+      <div class='container'>\
+        <div class='heading-container'>\
+          <h2>Still have questions?</h2>\
+          <p>Contact us for more information or assistance.</p>\
+        </div>\
+\
+        <form action='#'>\
+          <div class='group'>\
+            <input placeholder='Full Name' type='text'/>\
+            <input placeholder='Email' type='text'/>\
+          </div>\
+          <textarea placeholder='Your Message'/>\
+          <button class='btn'>Send Message</button>\
+        </form>\
+      </div>\
+    </section>\
+\
+    <!-- End of contact form -->\
+\
+    <footer>\
+      <div class='container'>\
+        <div class='top'>\
+          <div class='left'>\
+            <a class='logo' href='#'>Revision Drive</a>\
+            <p>Enjoy intuitive, lag-free study sessions across all your devices, ensuring maximum focus.</p>\
+          </div>\
+\
+          <div class='right'>\
+            <p>Follow us on</p>\
+            <div class='social'>\
+              <a href='#'>\
+                <img alt='' src='images/x-logo.svg'/>\
+              </a>\
+\
+              <a href='#'>\
+                <img alt='' src='images/instagram-logo.svg'/>\
+              </a>\
+\
+              <a href='#'>\
+                <img alt='' src='images/dribbble-logo.svg'/>\
+              </a>\
+            </div>\
+          </div>\
+        </div>\
+\
+        <div class='copyright'>\
+          This website was developed by Revision Drive &#169; 2025\
+        </div>\
+      </div>\
+    </footer>\
+\
+    <script>\
+      \
+      const menuIcon = document.querySelector(&quot;.menu-icon&quot;);\
+const closeIcon = document.querySelector(&quot;.close-icon&quot;);\
+const mobileMenuItems = document.querySelector(&quot;.mobile-menu-items&quot;);\
+const allMobileMenuLinks = document.querySelectorAll(&quot;.mobile-menu-items a&quot;);\
+\
+const searchContainer = document.querySelector(&quot;.search-container&quot;);\
+const searchIcons = document.querySelectorAll(&quot;.search-icon&quot;);\
+const searchInput = document.querySelector(\
+  &quot;.search-input-container input[type=&#39;text&#39;]&quot;\
+);\
+const searchInputContainer = document.querySelector(&quot;.search-input-container&quot;);\
+\
+menuIcon.addEventListener(&quot;click&quot;, () =&gt; \{\
+  mobileMenuItems.classList.add(&quot;active&quot;);\
+\});\
+\
+closeIcon.addEventListener(&quot;click&quot;, () =&gt; \{\
+  mobileMenuItems.classList.remove(&quot;active&quot;);\
+\});\
+\
+allMobileMenuLinks.forEach((l) =&gt; \{\
+  l.addEventListener(&quot;click&quot;, () =&gt; \{\
+    mobileMenuItems.classList.remove(&quot;active&quot;);\
+  \});\
+\});\
+\
+// Search icon\
+\
+searchIcons.forEach((searchIcon) =&gt; \{\
+  searchIcon.addEventListener(&quot;click&quot;, () =&gt; \{\
+    searchContainer.classList.add(&quot;active&quot;);\
+    searchInput.focus();\
+  \});\
+\});\
+\
+document.addEventListener(&quot;keydown&quot;, (e) =&gt; \{\
+  if (e.key === &quot;Escape&quot;) \{\
+    searchContainer.classList.remove(&quot;active&quot;);\
+    searchInput.value = &quot;&quot;;\
+  \}\
+\});\
+\
+document.addEventListener(&quot;click&quot;, (e) =&gt; \{\
+  if (\
+    e.target.closest(&quot;.search-input-container&quot;) ||\
+    e.target.closest(&quot;.search-icon&quot;)\
+  )\
+    return;\
+\
+  searchContainer.classList.remove(&quot;active&quot;);\
+  searchInput.value = &quot;&quot;;\
+\});\
+\
+       </script>\
+  </body>\
+</html>}
